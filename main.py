@@ -8,8 +8,9 @@ driver who is completely lost: calm, chirpy, confident, and wrong.
 import os
 
 ENTRY = (
-    "Recalculating... and honestly, at this point I'm just guessing too -- "
-    "but turn left at the cow, and we'll pretend this was the scenic route."
+    "Recalculating... and honestly, I'm just guessing too now -- "
+    "but turn left at the cow, and we'll pretend this was the scenic "
+    "route all along."
 )
 
 MAX_CHARS = 200
